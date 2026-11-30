@@ -1,0 +1,48 @@
+{
+  "scope": "Synthetic reference; no real orders or email",
+  "orders": [
+    {
+      "sku": "SKU1",
+      "name": "Mackerel",
+      "demand": 24.52,
+      "recommended": 20,
+      "exception": true
+    },
+    {
+      "sku": "SKU2",
+      "name": "Choy sum",
+      "demand": 23.86,
+      "recommended": 16,
+      "exception": true
+    },
+    {
+      "sku": "SKU3",
+      "name": "Watermelon",
+      "demand": 35.3,
+      "recommended": 5,
+      "exception": false
+    },
+    {
+      "sku": "SKU4",
+      "name": "Rice",
+      "demand": 48.88,
+      "recommended": 40,
+      "exception": true
+    },
+    {
+      "sku": "SKU5",
+      "name": "Dried noodles",
+      "demand": 37.12,
+      "recommended": 10,
+      "exception": true
+    }
+  ],
+  "rollback_example": {
+    "shrinkage_pct": 4,
+    "sales_change_pct": -1,
+    "max_shrinkage_pct": 3,
+    "min_sales_change_pct": -2,
+    "active_model": "base-best",
+    "alert": "Illustrative rollback alert record; no email sent"
+  }
+}
